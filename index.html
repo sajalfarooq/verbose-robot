@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Fun Task Lists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Tasks</h1>
+    
+    <div class="lists-container">
+        <!-- First Task List -->
+        <div class="task-list-wrapper">
+            <h2>Personal Tasks</h2>
+            <div class="input-group">
+                <input type="text" id="taskInput1" class="task-input" placeholder="Add a personal task...">
+                <button onclick="addTask(1)">Add</button>
+            </div>
+            <ul id="taskList1" class="task-list"></ul>
+        </div>
+        
+        <!-- Second Task List -->
+        <div class="task-list-wrapper">
+            <h2>Work Tasks</h2>
+            <div class="input-group">
+                <input type="text" id="taskInput2" class="task-input" placeholder="Add a work task...">
+                <button onclick="addTask(2)">Add</button>
+            </div>
+            <ul id="taskList2" class="task-list"></ul>
+        </div>
+    </div>
+    
+    <!-- Hidden audio for completion MP3 -->
+    <audio id="completion-audio" src="Chikni.mp3" style="display: none;"></audio>
+    <!-- Hidden audio for deletion MP3 -->
+    <audio id="deletion-audio" src="Kar har medan.mp3" style="display: none;"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
